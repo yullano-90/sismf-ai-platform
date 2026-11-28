@@ -39,7 +39,7 @@ Como construir e avaliar uma plataforma RAG em que a confiabilidade da camada de
 
 **Dentro do escopo:** ingestão, mensageria, Data Lakehouse (Medalhão), qualidade de dados, embeddings, banco vetorial, RAG, avaliação, alta disponibilidade e observabilidade, tudo em Python.
 
-**Fora do escopo:** desenvolvimento em C#/.NET (trilha de estudo separada), sistemas agênticos (trabalho futuro) e integração operacional com qualquer ferrovia real.
+**Fora do escopo:** sistemas agênticos (trabalho futuro) e integração operacional com qualquer ferrovia real.
 
 ### 1.5 Estrutura do trabalho
 

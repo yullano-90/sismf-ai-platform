@@ -40,6 +40,8 @@ Data Engineering • Generative AI • RAG • Reliable Data Pipelines • Pytho
 </td>
 <td align="center" width="50%">
 <a href="https://br.linkedin.com/in/danieljr">
+<img src="https://media.licdn.com/dms/image/v2/D5603AQGfjYU5qYLUSA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1718293634985?e=1796860800&v=beta&t=nQVkWDKG0wjmBIcnVVKmYPObWv2LDGPgPxERKF35GCU" width="120" alt="Professor Daniel Lima">
+<br>
 <strong>Prof. Dr. Daniel Lima Gomes Jr.</strong>
 </a>
 <br>
@@ -52,7 +54,7 @@ Data Engineering • Generative AI • RAG • Reliable Data Pipelines • Pytho
 
 <br><br><br>
 
-##### VERSÃO 1.1.0 • NOVEMBRO 2026
+##### VERSÃO 0.0.1 • NOVEMBRO 2026
 
 **SÃO LUÍS, MARANHÃO – BRASIL**
 
@@ -94,10 +96,9 @@ Prof. Dr. Daniel Lima Gomes Jr. • Departamento de Computação / IFMA
 
 ## Controle de Versões
 
-| Release/Versão | Local | Data | Observação |
-|---|---|---|---|
-| v1.0.0 | São Luís - MA | Novembro de 2026 | Primeira proposta (inclui engenharia de software em C#/.NET) |
-| v1.1.0 | São Luís - MA | Novembro de 2026 | Redesenho: foco em Engenharia de Dados e IA, em Python |
+| Release/Versão | Local | Data |
+|---|---|---|
+| v0.0.1 | São Luís - MA | Novembro de 2026 |
 
 ## Público-Alvo
 
@@ -459,8 +460,6 @@ A utilização de nomes e imagens deverá respeitar as autorizações e os direi
 ### CONSIDERAÇÕES FINAIS
 
 O SISMF AI Platform propõe explorar a convergência entre Engenharia de Dados e Inteligência Artificial para investigar soluções aplicadas a ambientes ferroviários, com foco em dados confiáveis, recuperação de conhecimento com RAG e arquitetura modular.
-
-A evolução da plataforma em C#/.NET, que fazia parte da proposta v1.0.0, passa a ser uma trilha de estudo separada e não integra o escopo desta pesquisa.
 
 **From Railway Operations to Intelligent Railway Systems.**
 
